@@ -20,8 +20,8 @@
 - Certified copies of vital records (birth, death, marriage); those come from the issuing agency
 - Form I-9 employment verification (prohibited for California notaries)
 
-## Pricing (through December 31, 2026)
-- $15 per notarized signature, the California statutory maximum. Rises to $20 on January 1, 2027.
+## Pricing
+- $20 per notarized signature, the California statutory maximum
 - Flat travel fee by zone: Zone 1 $45, Zone 2 $60, Zone 3 $75, Zone 4 by quote
 - Surcharges: after-hours +$35, same-day rush +$35, hospital or care facility +$25
 - Full schedule: https://signontheline.net/pricing.html
